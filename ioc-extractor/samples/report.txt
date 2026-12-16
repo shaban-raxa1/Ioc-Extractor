@@ -1,0 +1,12 @@
+Threat summary (synthetic example for testing)
+
+The phishing email came from billing[@]invoice-portal[.]top and linked to
+hxxps://invoice-portal[.]top/view/INV-2291.html which served a ZIP containing
+Invoice_2291.js (SHA256: 3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea).
+
+The script downloaded a second stage from hxxp://198.51.100[.]77/u.bin and
+beaconed to cdn-update[.]example-cloud[.]net (203.0.113.45) every 300 seconds.
+MD5 of the loader: 44d88612fea8a8f36de82e1278abb02f
+Internal host 10.20.0.15 was the first infected machine.
+
+Exploited vulnerability: cve-2023-23397. Techniques: T1566.001, T1059.007, T1071.001.
